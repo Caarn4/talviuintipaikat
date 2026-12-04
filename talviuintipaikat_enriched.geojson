@@ -799,6 +799,10 @@
       "properties": {
         "lipas_id": "529918",
         "nimi": "Rampsin avantouintipaikka",
+        "season_note": {
+          "fi": "Ei talviuintia kaudella 2026–2027.",
+          "en": "No winter swimming in the 2026–2027 season."
+        },
         "kunta": "Hamina",
         "url": "https://lipas.fi/liikuntapaikat/529918",
         "maksullinen": "",
@@ -11564,6 +11568,10 @@
       "properties": {
         "lipas_id": "",
         "nimi": "Aakenuspirtin avanto",
+        "season_note": {
+          "fi": "Suljettu helmikuuhun 2027 asti. Tarkista aukiolo ennen käyntiä.",
+          "en": "Closed until February 2027. Check opening hours before visiting."
+        },
         "kunta": "Kittilä",
         "url": "https://www.levi.fi/palvelut/aakenuspirtit/",
         "maksullinen": "",

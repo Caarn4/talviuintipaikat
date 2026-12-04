@@ -36,6 +36,7 @@
     const add = (tag, value, cls) => { if (!value) return; const n=document.createElement(tag); n.textContent=value; if(cls)n.className=cls; el.append(n); };
     add('h3', props.nimi || props.name || window.TWLocale.text('Nimetön paikka'));
     add('p', props.address, 'location-address'); add('p', props.kunta || props.municipality, 'municipality');
+    add('p', props.season_note?.[document.documentElement.lang]);
     const badge=create(props); if(badge)el.append(badge);
     const actions=document.createElement('div');actions.className='actions';
     function link(label, href){try{const u=new URL(href);if(!['https:','http:'].includes(u.protocol)||u.username||u.password)return;const a=document.createElement('a');a.textContent=label;a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';actions.append(a);}catch{}}
