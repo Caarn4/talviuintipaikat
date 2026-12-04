@@ -1148,6 +1148,7 @@
           <div class="cardTitle" id="detailTitle">—</div>
           <div class="cardSub" id="detailAddress" hidden></div>
           <div class="cardSub" id="detailSubtitle"></div>
+          <p id="detailSeasonNote" hidden></p>
 <div id="detailDippaajat" hidden></div>
           <span class="submissionBadge" id="detailSourceBadge" hidden>💡 Käyttäjien vinkkaama</span>
           <p class="premiumTestIntro" id="detailPremiumIntro" hidden>Tutustu Kokkolan Hickarö Resortiin. Katso ajankohtaiset vierailutiedot kohteen verkkosivuilta.</p>
@@ -1263,6 +1264,7 @@
           <div class="sheetTitle" id="msTitle">—</div>
             <div class="sheetSub" id="msAddress" hidden></div>
             <div class="sheetSub" id="msSubtitle"></div>
+          <p id="msSeasonNote" hidden></p>
             <span class="submissionBadge" id="msSourceBadge" hidden>💡 Käyttäjien vinkkaama</span>
           </div>
           <img id="msBasicPanorama" src="/assets/basic-location-panorama.png" alt="Talvinen avantouintimaisema, yleinen kuvituskuva" hidden />
@@ -1837,6 +1839,11 @@
       const props = feature.properties || {};
       window.TWDippaajat.mount($("detailDippaajat"), props);
       window.TWDippaajat.mount($("msDippaajat"), props);
+      const seasonNote = props.season_note?.[document.documentElement.lang];
+      for (const element of [$("detailSeasonNote"), $("msSeasonNote")]) {
+        element.textContent = seasonNote || "";
+        element.hidden = !seasonNote;
+      }
       const { name, addr } = featureLabel(feature);
 
       const muni = getMunicipality(props);
