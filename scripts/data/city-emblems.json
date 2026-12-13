@@ -16,12 +16,10 @@
     "preview": "/assets/city-emblems/espoo.png"
   },
   "Helsinki": {
-    "src": "/assets/city-emblems/helsinki.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:Helsinki.vaakuna.svg",
-    "license": "Public domain",
-    "artist": "",
-    "municipalitySource": "https://fi.wikipedia.org/wiki/Helsinki",
-    "preview": "/assets/city-emblems/helsinki.png"
+    "src": "/assets/city-emblems/helsinki-logo.png",
+    "preview": "/assets/city-emblems/helsinki-logo.png",
+    "type": "logo",
+    "source": "User supplied Helsinki logo, 2026-12-13"
   },
   "Inari": {
     "src": "/assets/city-emblems/inari.svg",
