@@ -128,5 +128,75 @@ window.TWPartnerProfiles = {
       "notice": "Check the current sauna sessions, available saunas and prices on Harjun Portti’s website before visiting.",
       "cardNotice": "Walk-in public sauna sessions"
     }
+  },
+  "visit_u108": {
+    "slug": "lainesauna",
+    "heading": "Puusaunan lämpöä ja pulahdus Oulujokeen",
+    "summary": "Kelluva puusauna ja talviuintia Saarelan satamassa Oulussa.",
+    "listingIntro": "Pysähdy Oulujoen äärelle nauttimaan puusaunan löylyistä ja talvipulahduksesta. Lainesaunan yleisövuoroille voit ostaa ennakkolipun verkosta. Lautan voi varata myös oman seurueen käyttöön.",
+    "paragraphs": [
+      "Lainesaunassa jokimaisema on osa saunahetkeä. Puulämmitteisen saunan suuresta ikkunasta avautuu näkymä Oulujoelle, ja talvikaudella löylyistä pääsee pulahtamaan avantoon. Saunalautta sijaitsee Saarelan satamassa Oulussa.",
+      "Tule yleisövuorolle tai varaa lautta omalle seurueellesi. Ennakkolipun voit ostaa verkosta. Ota mukaan uima-asu ja pyyhe; pyyhkeen voi myös vuokrata paikan päältä. Palju on tarjolla erikseen ilmoitetuilla vuoroilla."
+    ],
+    "services": [
+      "Puulämmitteinen sauna",
+      "Talviuinti",
+      "Yleisövuorot",
+      "Yksityisvaraukset",
+      "Palju valituilla vuoroilla",
+      "WC"
+    ],
+    "noticeTitle": "Suunnittele saunahetkesi",
+    "notice": "Tarkista vuorot, lippuvaihtoehdot ja paljun saatavuus Lainesaunan varauskalenterista. Yksityisvaraukset voivat vaikuttaa yleisövuoroihin.",
+    "cardNotice": "Yleisövuorot ja ennakkoliput verkossa",
+    "logo": "/assets/lainesauna/logo.png",
+    "images": [
+      {
+        "src": "/assets/lainesauna/talvi.jpg",
+        "alt": "Lainesaunan saunalautta ja avanto talvisella Oulujoella"
+      },
+      {
+        "src": "/assets/lainesauna/loylyt.jpg",
+        "alt": "Saunojia puulämmitteisessä saunassa jokimaiseman äärellä"
+      },
+      {
+        "src": "/assets/lainesauna/ilta.jpg",
+        "alt": "Saunalautan palju ja revontulet iltataivaalla"
+      }
+    ],
+    "en": {
+      "heading": "Wood-fired warmth and a dip in the Oulujoki",
+      "summary": "A floating wood-fired sauna and winter swimming in Saarela, Oulu.",
+      "listingIntro": "Enjoy a wood-fired sauna and a winter dip by the Oulujoki river. Buy a ticket for a public session online or book the floating sauna for your own group.",
+      "paragraphs": [
+        "Watch the river from the sauna’s large window, warm up by the wood-fired stove and step out for a winter dip. Lainesauna is moored at Saarela harbour in Oulu.",
+        "Join a public session or book the sauna for your group. Tickets are available online. Bring swimwear and a towel, or rent a towel on site. The hot tub is available during selected sessions."
+      ],
+      "services": [
+        "Wood-fired sauna",
+        "Winter swimming",
+        "Public sessions",
+        "Private bookings",
+        "Hot tub on selected sessions",
+        "Toilet"
+      ],
+      "noticeTitle": "Plan your visit",
+      "notice": "Check the booking calendar for sessions, ticket options and hot tub availability. Private bookings may affect public opening times.",
+      "cardNotice": "Public sessions and advance tickets online",
+      "images": [
+        {
+          "src": "/assets/lainesauna/talvi.jpg",
+          "alt": "Lainesauna floating sauna and ice swimming spot in winter"
+        },
+        {
+          "src": "/assets/lainesauna/loylyt.jpg",
+          "alt": "Visitors enjoying the wood-fired sauna with river views"
+        },
+        {
+          "src": "/assets/lainesauna/ilta.jpg",
+          "alt": "Hot tub on the floating sauna beneath the northern lights"
+        }
+      ]
+    }
   }
 };
