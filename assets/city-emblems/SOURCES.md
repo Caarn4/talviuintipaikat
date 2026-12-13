@@ -36,3 +36,5 @@ Public-domain files from Wikimedia Commons. Municipalities matched to their curr
 - Vaasa: https://commons.wikimedia.org/wiki/File:Vaasa.vaakuna2.svg — Public domain
 - Vantaa: https://commons.wikimedia.org/wiki/File:Vantaa.vaakuna.svg — Public domain
 - Ähtäri: https://commons.wikimedia.org/wiki/File:%C3%84ht%C3%A4ri.vaakuna.svg — Public domain
+
+Helsinki logo override: user-supplied PNG on 2026-12-13. Original file preserved without image edits; replaces the coat of arms in page rendering. No public-domain claim for this logo.
