@@ -29,6 +29,7 @@ for(const {name,features} of groups.values()){
  if(!published) html=html.replace('content="index,follow"','content="noindex,nofollow"');
  const area=require('./regions.cjs').find(a=>a.regions.includes(require('./data/municipality-regions-2026.json').municipalities[name]));
  if(area)html=html.replace('<body>', '<body><nav class="language-switch" aria-label="Kieli"><a href="'+require('./localization.cjs').route('/alueet/'+area.slug+'/')+'?kunta='+encodeURIComponent(name)+'" lang="en">English · '+escape(name)+'</a></nav>');
+ html=require('./city-image.cjs')(html);
  outputs.push({route,html,count:features.length,published,name});
 }
 // Validate every route before writing any output.
