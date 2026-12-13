@@ -13,7 +13,9 @@ window.TWPartnerProfiles = {
       "Kahvila ja bistro",
       "Kertaliput"
     ],
-    "notice": "Talviuintipaikka on valmistumassa käyttöön. Avausajankohta tarkentuu.",
+    "noticeTitle": "Talviuinti",
+    "notice": "Talviuintipaikka on käytössä. Tarkista ajantasaiset vuorot ja aukioloajat kohteen verkkosivuilta ennen käyntiä.",
+    "cardNotice": "Talviuintipaikka on käytössä",
     "images": [
       {
         "src": "/assets/lempea/maisemasauna.jpg",
@@ -48,7 +50,9 @@ window.TWPartnerProfiles = {
         "Café and bistro",
         "Single tickets"
       ],
-      "notice": "The winter swimming spot is being prepared. The opening date is still to be confirmed.",
+      "noticeTitle": "Winter swimming",
+      "notice": "The winter swimming spot is in use. Check the venue’s website for current sessions and opening hours before your visit.",
+      "cardNotice": "Winter swimming is available",
       "images": [
         {
           "src": "/assets/lempea/maisemasauna.jpg",
