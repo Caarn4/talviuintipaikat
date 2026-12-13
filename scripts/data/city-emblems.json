@@ -1,0 +1,274 @@
+{
+  "Enontekiö": {
+    "src": "/assets/city-emblems/enontekio.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Enonteki%C3%B6.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Enonteki%C3%B6",
+    "preview": "/assets/city-emblems/enontekio.png"
+  },
+  "Espoo": {
+    "src": "/assets/city-emblems/espoo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Espoo.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Espoo",
+    "preview": "/assets/city-emblems/espoo.png"
+  },
+  "Helsinki": {
+    "src": "/assets/city-emblems/helsinki.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Helsinki.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Helsinki",
+    "preview": "/assets/city-emblems/helsinki.png"
+  },
+  "Inari": {
+    "src": "/assets/city-emblems/inari.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Inari.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Inari",
+    "preview": "/assets/city-emblems/inari.png"
+  },
+  "Jyväskylä": {
+    "src": "/assets/city-emblems/jyvaskyla.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jyv%C3%A4skyl%C3%A4.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4",
+    "preview": "/assets/city-emblems/jyvaskyla.png"
+  },
+  "Kalajoki": {
+    "src": "/assets/city-emblems/kalajoki.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Himanka.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Care\" title=\"User:Care\">User:Care</a>; Original design by Gustaf von Numers.",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Kalajoki",
+    "preview": "/assets/city-emblems/kalajoki.png"
+  },
+  "Kemiönsaari": {
+    "src": "/assets/city-emblems/kemionsaari.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dragsfj%C3%A4rd.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Care\" title=\"User:Care\">Care</a>",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Kemi%C3%B6nsaari",
+    "preview": "/assets/city-emblems/kemionsaari.png"
+  },
+  "Kittilä": {
+    "src": "/assets/city-emblems/kittila.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kittil%C3%A4.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Care\" title=\"User:Care\">Care</a>",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Kittil%C3%A4",
+    "preview": "/assets/city-emblems/kittila.png"
+  },
+  "Kokkola": {
+    "src": "/assets/city-emblems/kokkola.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kokkola.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Care\" title=\"User:Care\">User:Care</a>; Original design by Olof Eriksson and Into I. Suominen.",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Kokkola",
+    "preview": "/assets/city-emblems/kokkola.png"
+  },
+  "Kolari": {
+    "src": "/assets/city-emblems/kolari.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kolari.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Kolari",
+    "preview": "/assets/city-emblems/kolari.png"
+  },
+  "Kuopio": {
+    "src": "/assets/city-emblems/kuopio.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuopio.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Kuopio",
+    "preview": "/assets/city-emblems/kuopio.png"
+  },
+  "Kustavi": {
+    "src": "/assets/city-emblems/kustavi.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kustavi_vaakuna.svg",
+    "license": "Public domain",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Pesasa\" title=\"User:Pesasa\">Pesasa</a>",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Kustavi",
+    "preview": "/assets/city-emblems/kustavi.png"
+  },
+  "Kuusamo": {
+    "src": "/assets/city-emblems/kuusamo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuusamo.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Care\" title=\"User:Care\">Care</a>; Original design by Kaj and Terttu Kajander.",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Kuusamo",
+    "preview": "/assets/city-emblems/kuusamo.png"
+  },
+  "Lahti": {
+    "src": "/assets/city-emblems/lahti.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lahti.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Lahti",
+    "preview": "/assets/city-emblems/lahti.png"
+  },
+  "Luoto": {
+    "src": "/assets/city-emblems/luoto.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Luoto.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Care\" title=\"User:Care\">Care</a>. Original design by Gustaf von Numers.",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Luoto",
+    "preview": "/assets/city-emblems/luoto.png"
+  },
+  "Muonio": {
+    "src": "/assets/city-emblems/muonio.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Muonio.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Muonio",
+    "preview": "/assets/city-emblems/muonio.png"
+  },
+  "Naantali": {
+    "src": "/assets/city-emblems/naantali.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Naantali.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Hapo\" title=\"User:Hapo\">Hapo</a>",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Naantali",
+    "preview": "/assets/city-emblems/naantali.png"
+  },
+  "Oulu": {
+    "src": "/assets/city-emblems/oulu.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Oulu.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "City of Oulu",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Oulu",
+    "preview": "/assets/city-emblems/oulu.png"
+  },
+  "Pelkosenniemi": {
+    "src": "/assets/city-emblems/pelkosenniemi.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pelkosenniemi.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Pelkosenniemi",
+    "preview": "/assets/city-emblems/pelkosenniemi.png"
+  },
+  "Pori": {
+    "src": "/assets/city-emblems/pori.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Porin_vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Pori",
+    "preview": "/assets/city-emblems/pori.png"
+  },
+  "Puumala": {
+    "src": "/assets/city-emblems/puumala.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Puumala.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Cryonic07\" title=\"User:Cryonic07\">Cryonic07</a>; Original design by Tapio Vallioja.",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Puumala",
+    "preview": "/assets/city-emblems/puumala.png"
+  },
+  "Rauma": {
+    "src": "/assets/city-emblems/rauma.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rauma.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Care\" title=\"User:Care\">Care</a>; Original design by Carolus Lindberg.",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Rauma",
+    "preview": "/assets/city-emblems/rauma.png"
+  },
+  "Rovaniemi": {
+    "src": "/assets/city-emblems/rovaniemi.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rovaniemi.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Rovaniemi",
+    "preview": "/assets/city-emblems/rovaniemi.png"
+  },
+  "Salla": {
+    "src": "/assets/city-emblems/salla.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Salla.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Salla",
+    "preview": "/assets/city-emblems/salla.png"
+  },
+  "Savonlinna": {
+    "src": "/assets/city-emblems/savonlinna.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Savonlinna.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Savonlinna",
+    "preview": "/assets/city-emblems/savonlinna.png"
+  },
+  "Sodankylä": {
+    "src": "/assets/city-emblems/sodankyla.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sodankyla.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Sodankyl%C3%A4",
+    "preview": "/assets/city-emblems/sodankyla.png"
+  },
+  "Sotkamo": {
+    "src": "/assets/city-emblems/sotkamo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sotkamo.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Sotkamo",
+    "preview": "/assets/city-emblems/sotkamo.png"
+  },
+  "Suomussalmi": {
+    "src": "/assets/city-emblems/suomussalmi.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Suomussalmi.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Suomussalmi",
+    "preview": "/assets/city-emblems/suomussalmi.png"
+  },
+  "Tampere": {
+    "src": "/assets/city-emblems/tampere.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tampere.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Tampere",
+    "preview": "/assets/city-emblems/tampere.png"
+  },
+  "Turku": {
+    "src": "/assets/city-emblems/turku.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Turku.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Turku",
+    "preview": "/assets/city-emblems/turku.png"
+  },
+  "Uusikaupunki": {
+    "src": "/assets/city-emblems/uusikaupunki.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Uusikaupunki.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Uusikaupunki",
+    "preview": "/assets/city-emblems/uusikaupunki.png"
+  },
+  "Vaasa": {
+    "src": "/assets/city-emblems/vaasa.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vaasa.vaakuna2.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Vaasa",
+    "preview": "/assets/city-emblems/vaasa.png"
+  },
+  "Vantaa": {
+    "src": "/assets/city-emblems/vantaa.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vantaa.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/Vantaa",
+    "preview": "/assets/city-emblems/vantaa.png"
+  },
+  "Ähtäri": {
+    "src": "/assets/city-emblems/ahtari.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%84ht%C3%A4ri.vaakuna.svg",
+    "license": "Public domain",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Hippopha%C3%AB\" title=\"User:Hippophaë\">User:Hippophaë</a>",
+    "municipalitySource": "https://fi.wikipedia.org/wiki/%C3%84ht%C3%A4ri",
+    "preview": "/assets/city-emblems/ahtari.png"
+  }
+}

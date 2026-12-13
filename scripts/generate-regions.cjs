@@ -70,7 +70,7 @@ module.exports=function(out,cities,lang="fi"){
  let englishFallback='';
  if(!en&&!i18n.routes[pageUrl]){const region=areas.find(r=>r.regions.includes(mapping[a.name]));if(region)englishFallback=i18n.route('/alueet/'+region.slug+'/')+'?kunta='+encodeURIComponent(a.name);}
  const dir=path.join(out,en?i18n.route(pageUrl):pageUrl);fs.mkdirSync(dir,{recursive:true});let page=shell(`Talviuintipaikat – ${a.name}`,`${a.intro} Tutustu ${a.features.length} talviuintipaikkaan kartalla ja listassa.`,pageUrl,body,true,lang);
- if(a.url)page=require('./city-image.cjs')(page,en);
+ if(a.url)page=require('./city-image.cjs')(page,en,a.regions);
  if(englishFallback)page=page.replace(`href="${pageUrl}" lang="en"`,`href="${englishFallback}" lang="en"`);
  fs.writeFileSync(path.join(dir,'index.html'),page);
  }
