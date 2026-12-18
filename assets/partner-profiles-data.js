@@ -202,5 +202,82 @@ window.TWPartnerProfiles = {
         }
       ]
     }
+  },
+  "user_submission_marina_vista": {
+    "heading": "Löylyjä meren päällä Raumalla",
+    "paragraphs": [
+      "Marina Vistassa saunot veden äärellä: saunalautan ikkunoista avautuu merimaisema, ja terassilta pääset virkistäytymään mereen ympäri vuoden. Saunahetkeen voit yhdistää ruokailun Marina Vistan ravintolassa – vaikkapa aamupuuron.",
+      "Käytössä on kaksi yleistä sekasaunaa sekä erilliset puku- ja suihkutilat naisille ja miehille. Pukuhuoneissa on lukittavat kaapit. Saunassa käytetään uima-asua."
+    ],
+    "services": [
+      "Saunalautta",
+      "Meriuinti",
+      "Yleiset saunat",
+      "Pukuhuoneet ja suihkut"
+    ],
+    "noticeTitle": "Saunavuorot ja muut palvelut",
+    "notice": "Tutustu ajantasaisiin aukioloaikoihin, hintoihin ja muihin palveluihin, kuten saunamenuun, kohteen verkkosivuilla.",
+    "summary": "Kelluva saunalautta ja meripulahdus Rauman Syväraumanlahdessa.",
+    "cardNotice": "Meriuintia ympäri vuoden",
+    "websiteLabel": "Kohteen verkkosivut ↗",
+    "images": [
+      {
+        "src": "/assets/marina-vista/sea-view.png",
+        "alt": "Saunan ikkunoista avautuva merimaisema"
+      },
+      {
+        "src": "/assets/marina-vista/exterior.png",
+        "alt": "Marina Vistan saunalautta ja terassi"
+      },
+      {
+        "src": "/assets/marina-vista/winter.png",
+        "alt": "Saunalautan talvinen terassi"
+      },
+      {
+        "src": "/assets/marina-vista/sauna.png",
+        "alt": "Saunoja nauttimassa merinäköalasta"
+      }
+    ],
+    "slug": "marina-vista",
+    "logo": "/assets/marina-vista/logo.png",
+    "address": "Suvitie 14, 26100 Rauma",
+    "en": {
+      "heading": "Sauna warmth on the sea in Rauma",
+      "paragraphs": [
+        "Unwind by the water at Marina Vista. Enjoy sea views from the floating sauna and step out onto the terrace for a dip in the sea all year round. Combine your sauna visit with a meal at Marina Vista’s restaurant – perhaps a bowl of morning porridge.",
+        "There are two public mixed-gender saunas, with separate changing rooms and showers for women and men. Lockable lockers are available in the changing rooms. Swimwear is worn in the sauna."
+      ],
+      "services": [
+        "Floating sauna",
+        "Sea swimming",
+        "Public saunas",
+        "Changing rooms and showers"
+      ],
+      "noticeTitle": "Sauna sessions and other services",
+      "notice": "Explore current opening hours, prices and other services, including the sauna menu, on the venue’s website.",
+      "summary": "A floating sauna and a refreshing sea dip in Rauma’s Syväraumanlahti bay.",
+      "cardNotice": "Year-round sea swimming",
+      "websiteLabel": "Venue website ↗",
+      "images": [
+        {
+          "src": "/assets/marina-vista/sea-view.png",
+          "alt": "Sauna overlooking the sea"
+        },
+        {
+          "src": "/assets/marina-vista/exterior.png",
+          "alt": "Marina Vista floating sauna"
+        },
+        {
+          "src": "/assets/marina-vista/winter.png",
+          "alt": "Winter terrace by the sea"
+        },
+        {
+          "src": "/assets/marina-vista/sauna.png",
+          "alt": "Sauna visitor enjoying the sea view"
+        }
+      ],
+      "listingIntro": "Unwind by the water at Marina Vista. Enjoy sea views from the floating sauna and step out onto the terrace for a dip in the sea all year round. Combine your sauna visit with a meal at Marina Vista’s restaurant – perhaps a bowl of morning porridge."
+    },
+    "listingIntro": "Marina Vistassa saunot veden äärellä: saunalautan ikkunoista avautuu merimaisema, ja terassilta pääset virkistäytymään mereen ympäri vuoden. Saunahetkeen voit yhdistää ruokailun Marina Vistan ravintolassa – vaikkapa aamupuuron."
   }
 };
