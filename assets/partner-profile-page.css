@@ -32,3 +32,6 @@ body{min-height:100vh;background-attachment:fixed}.profile-back{color:var(--ice)
  .tw-carousel-dots button[aria-pressed=true]:after{background:#e4aa23}
  .tw-carousel-dots button:focus-visible{outline:2px solid #7cc6d8}
 }
+
+/* Wide Marina Vista wordmark. */
+[data-partner-id="user_submission_marina_vista"] .heading>img{width:190px;height:auto;border-radius:0}@media(max-width:720px){[data-partner-id="user_submission_marina_vista"] .heading>img{width:110px}}
