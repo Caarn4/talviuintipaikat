@@ -71,8 +71,8 @@
 .tw-photo-track:focus-visible{outline:3px solid #7cc6d8;outline-offset:-3px}
 @media(max-width:720px){
  [data-carousel]{padding-bottom:28px!important;box-sizing:border-box}
- .tw-photo-track{gap:8px;height:calc(100% - 0px)}
- .tw-photo-slide{flex-basis:86%}.tw-photo-slide:first-child{scroll-snap-align:start}.tw-photo-slide:last-child{scroll-snap-align:end}
+ .tw-photo-track{gap:0;height:100%}
+ .tw-photo-slide{flex-basis:100%}.tw-photo-slide:first-child{scroll-snap-align:start}.tw-photo-slide:last-child{scroll-snap-align:end}
  .tw-carousel-controls{display:none}
  .tw-carousel-dots{display:flex;position:absolute;bottom:0;left:0;right:0;justify-content:center;height:28px;align-items:center}
  .tw-carousel-dots button{padding:0;width:28px;height:28px;border:0;background:transparent;cursor:pointer}
